@@ -1,16 +1,29 @@
-## Hi there 👋
+# **Bilol Gafarov** — *Python Backend Engineer*  
 
-<!--
-**billiGF/billiGF** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+📧 gbilolik@gmail.com | 📞 +992 870 15-25-25 | [LinkedIn](https://www.linkedin.com/in/bilol-gafarov-282281378/)
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 💡 About Me
+Python backend developer with 1 years of commercial experience, working in teams of 2 to 10 members in both on-site and remote settings.I have end-to-end experience in the development cycle, from gathering product owner requirements to implementing a fully automated release process, advanced analytics, and CI/CD pipelines.I quickly establish rapport, take ownership of responsibilities, and thrive on solving complex challenges. My background in mathematics, physics, economics, and investing further strengthens my analytical and problem-solving skills.
+
+---
+
+## 🛠️ Technical Skills
+**Backend / Infrastructure**  
+Python | FastAPI | Django | PostgreSQL | MongoDB | Kafka | Docker | Kubernetes 
+Redis | Linux | CI/CD (GitHub Actions)  
+  
+
+**Tools & Libraries**  
+SQLAlchemy | BeautifulSoup (bs4) | Selenium | Telegram API | REST API  
+Git  
+
+---
+
+## 🤝 Soft Skills
+Communication & Idea Presentation | Teamwork  
+Leadership & Mentorship | Adaptability | Time Management  
+Critical Thinking & Problem-Solving | Proactivity  
+Accountability / Responsibility | Negotiation Skills  
+
