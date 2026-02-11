@@ -1,6 +1,6 @@
 # **Bilol Gafarov** — *Python Backend Engineer*  
 
-📧 gbilolik@gmail.com | 📞 +992 870 15-25-25 | [LinkedIn](https://www.linkedin.com/in/bilol-gafarov-282281378/)
+📧 gbilolik@gmail.com | 📞 +992 917 09-08-15 | [LinkedIn](https://www.linkedin.com/in/bilol-gafarov-282281378/)
 
 ---
 
