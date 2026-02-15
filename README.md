@@ -5,7 +5,7 @@
 ---
 
 ## 💡 About Me
-Python backend developer with 1 years of commercial experience, working in teams of 2 to 10 members in both on-site and remote settings.I have end-to-end experience in the development cycle, from gathering product owner requirements to implementing a fully automated release process, advanced analytics, and CI/CD pipelines.I quickly establish rapport, take ownership of responsibilities, and thrive on solving complex challenges. My background in mathematics, physics, economics, and investing further strengthens my analytical and problem-solving skills.
+Python backend developer with 2.5+ years of commercial experience, working in teams of 2 to 10 members in both on-site and remote settings.I have end-to-end experience in the development cycle, from gathering product owner requirements to implementing a fully automated release process, advanced analytics, and CI/CD pipelines.I quickly establish rapport, take ownership of responsibilities, and thrive on solving complex challenges. My background in mathematics, physics, economics, and investing further strengthens my analytical and problem-solving skills.
 
 ---
 
